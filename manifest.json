@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Monkeytype Arabic Translator",
+  "name": "Monkeytype French to English Translator",
   "version": "1.0.0",
-  "description": "Shows an Arabic translation for the active Monkeytype word in a compact overlay above it.",
+  "description": "Shows an English translation for the active French Monkeytype word in a compact overlay above it.",
   "host_permissions": [
     "https://monkeytype.com/*",
     "https://api.mymemory.translated.net/*"

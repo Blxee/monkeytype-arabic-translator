@@ -1,6 +1,6 @@
-# monkeytype-arabic-translator
+# monkeytype-french-english-translator
 
-Brave/Chrome extension that shows an Arabic translation for the active Monkeytype word in a compact overlay above it.
+Brave/Chrome extension that translates the active French Monkeytype word to English in a compact overlay.
 
 ## Install
 
@@ -12,11 +12,11 @@ Brave/Chrome extension that shows an Arabic translation for the active Monkeytyp
 ## Behavior
 
 - Watches the active Monkeytype word.
-- Fetches an Arabic translation from MyMemory.
-- Displays only the Arabic translation in a compact overlay.
+- Fetches an English translation from MyMemory using the French→English language pair.
+- Displays only the English translation in a compact overlay.
 - Keeps the overlay positioned above the active word.
 
 ## Notes
 
 - This works on `https://monkeytype.com`.
-- Translation quality depends on the external translation service.# monkeytype-arabic-translator
+- Translation quality depends on the external translation service.

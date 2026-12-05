@@ -1,5 +1,5 @@
 (function () {
-  const overlayId = "arabic-translation-overlay";
+  const overlayId = "english-translation-overlay";
   const positionGap = 12;
   const viewportMargin = 8;
   const state = {
@@ -27,7 +27,7 @@
     root.id = overlayId;
     root.innerHTML = `
       <div class="amt-window" role="status" aria-live="polite">
-        <div class="amt-translation" data-role="translation">Type on Monkeytype to see the Arabic translation here.</div>
+        <div class="amt-translation" data-role="translation">Type on Monkeytype to see the English translation here.</div>
       </div>
     `;
 
@@ -109,7 +109,7 @@
 
   function cleanWord(text) {
     return String(text || "")
-      .replace(/[^A-Za-z'-]/g, "")
+      .replace(/[^\p{L}'’-]/gu, "")
       .trim();
   }
 
@@ -204,7 +204,7 @@
     }
 
     if (!word) {
-      translationEl.textContent = "Type on Monkeytype to see the Arabic translation here.";
+      translationEl.textContent = "Type on Monkeytype to see the English translation here.";
       schedulePositionUpdate(state.activeElement);
       return;
     }

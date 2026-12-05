@@ -51,7 +51,7 @@ async function fetchTranslation(rawWord) {
   const request = (async () => {
     const url = new URL("https://api.mymemory.translated.net/get");
     url.searchParams.set("q", word);
-    url.searchParams.set("langpair", "en|ar");
+    url.searchParams.set("langpair", "fr|en");
 
     const response = await fetch(url.toString(), {
       method: "GET",

@@ -1,4 +1,4 @@
-#arabic-translation-overlay {
+#english-translation-overlay {
   position: fixed;
   left: 50%;
   top: 16px;
@@ -6,7 +6,7 @@
   pointer-events: none;
 }
 
-#arabic-translation-overlay .amt-window {
+#english-translation-overlay .amt-window {
   width: min(220px, calc(100vw - 24px));
   pointer-events: auto;
   background: rgba(12, 16, 24, 0.9);
@@ -19,16 +19,16 @@
   user-select: none;
 }
 
-#arabic-translation-overlay .amt-translation {
+#english-translation-overlay .amt-translation {
   padding: 10px;
-  font-family: "Noto Naskh Arabic", "Amiri", "Scheherazade New", "Tahoma", serif;
+  font-family: "Segoe UI", "Noto Sans", "Helvetica Neue", sans-serif;
   font-size: 19px;
   line-height: 1.25;
   font-weight: 600;
   font-feature-settings: "liga" 1, "calt" 1;
   color: #ffffff;
   word-break: break-word;
-  direction: rtl;
+  direction: ltr;
   text-align: center;
   unicode-bidi: plaintext;
   display: -webkit-box;
@@ -39,7 +39,7 @@
   min-height: 2.5em;
 }
 
-#arabic-translation-overlay .amt-translation:empty::before {
+#english-translation-overlay .amt-translation:empty::before {
   content: "";
   display: block;
   min-height: 2.5em;
